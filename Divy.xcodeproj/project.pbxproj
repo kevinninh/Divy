@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		7D62B7D330C36FEE00F37769 /* README.md in Sources */ = {isa = PBXBuildFile; fileRef = 7D62B7D230C36FE300F37769 /* README.md */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		7DC17FDE30AABF8600C8A0A9 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -24,6 +28,7 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		7D62B7D230C36FE300F37769 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = README.md; sourceTree = "<group>"; };
 		7DC17FD030AABF8600C8A0A9 /* Divy.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Divy.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		7DC17FDD30AABF8600C8A0A9 /* DivyTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DivyTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		7DC17FE730AABF8600C8A0A9 /* DivyUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DivyUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -75,6 +80,7 @@
 		7DC17FC730AABF8600C8A0A9 = {
 			isa = PBXGroup;
 			children = (
+				7D62B7D230C36FE300F37769 /* README.md */,
 				7DC17FD230AABF8600C8A0A9 /* Divy */,
 				7DC17FE030AABF8600C8A0A9 /* DivyTests */,
 				7DC17FEA30AABF8600C8A0A9 /* DivyUITests */,
@@ -236,6 +242,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				7D62B7D330C36FEE00F37769 /* README.md in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
