@@ -6,16 +6,50 @@
 //
 
 import SwiftUI
-
 struct ContentView: View {
+    @State private var participantName: String = ""
+    private func addParticipant() {
+        // TODO 1: Remove leading and trailing whitespace
+
+        // TODO 2: Check that the name is not empty
+
+        // TODO 3: Initialize a new Participant
+
+        // TODO 4: Append it to receipt.participants
+
+        // TODO 5: Clear the text field
+
+        // TODO 6: Clear previously calculated balances
+    }
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        NavigationStack {
+            List {
+                Section("Receipt") {
+                    // Displays receipt items
+                }
+
+                Section("Participants") {
+                    // Displays existing participants
+                }
+                
+                Section("Add Participant") {
+                    TextField(
+                        "Participant Name",
+                        text: $participantName
+                    )
+
+                    Button("Add Participant") {
+                        addParticipant()
+                    }
+                }
+
+                Section {
+                    // Calculate Split button
+                }
+                
+            }
+            .navigationTitle("Receipt Splitter")
         }
-        .padding()
     }
 }
 
