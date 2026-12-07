@@ -21,6 +21,17 @@ struct ContentView: View {
 
         // TODO 6: Clear previously calculated balances
     }
+    
+    private func deleteParticipant(at offsets: IndexSet) {
+        // TODO: Identify the participants being deleted
+
+        // TODO: Remove their IDs from receipt item assignments
+
+        // TODO: Remove the participants from the receipt
+
+        // TODO: Invalidate previous calculated balances
+    }
+    
     var body: some View {
         NavigationStack {
             List {
@@ -30,6 +41,10 @@ struct ContentView: View {
 
                 Section("Participants") {
                     // Displays existing participants
+                    ForEach(receipt.participants) { person in
+                        // Keep your existing participant display
+                    }
+                    .onDelete(perform: deleteParticipant)
                 }
                 
                 Section("Add Participant") {
