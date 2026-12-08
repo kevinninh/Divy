@@ -37,6 +37,7 @@ struct ContentView: View {
             List {
                 Section("Receipt") {
                     // Displays receipt items
+                    return receipt
                 }
 
                 Section("Participants") {
