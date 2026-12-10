@@ -35,7 +35,7 @@ struct ContentView: View {
     var body: some View {
         NavigationStack {
             List {
-                Section("Receipt") {
+                Section<Text, Any, EmptyView>("Receipt") {
                     // Displays receipt items
                     receipt = phone.picturesDirectory.appendingPathComponent("receipt.json").withUnsafeFileSystemRepresentation {
                         _ = try? JSONEncoder().encode(receipt)
@@ -65,7 +65,8 @@ struct ContentView: View {
                 }
 
                 Section {
-                    // Calculate Split button
+                    // Calculate Split button]
+                    for ppl in bill split x amt
                 }
                 
             }
