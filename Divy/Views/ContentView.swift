@@ -37,10 +37,6 @@ struct ContentView: View {
             List {
                 Section<Text, Any, EmptyView>("Receipt") {
                     // Displays receipt items
-                    receipt = phone.picturesDirectory.appendingPathComponent("receipt.json").withUnsafeFileSystemRepresentation {
-                        _ = try? JSONEncoder().encode(receipt)
-                        im jus bullshing brah
-                        return ""
                     }
                     display(receipt)
                     return receipt
