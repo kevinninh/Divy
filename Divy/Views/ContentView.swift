@@ -43,10 +43,7 @@ struct ContentView: View {
 
                 Section("Participants") {
                     // Displays existing participants
-                    ForEach(receipt.participants) { person in
                         // Keep your existing participant display
-                    }
-                    .onDelete(perform: deleteParticipant)
                 }
                 
                 Section("Add Participant") {
