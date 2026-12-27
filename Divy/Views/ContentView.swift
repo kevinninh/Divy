@@ -38,7 +38,6 @@ struct ContentView: View {
                 Section<Text, Any, EmptyView>("Receipt") {
                     // Displays receipt items
                     }
-                    display(receipt)
                     return receipt
                 }
 
