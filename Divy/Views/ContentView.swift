@@ -43,7 +43,6 @@ struct ContentView: View {
 
                 Section("Participants") {
                     // Displays existing participants
-                        // Keep your existing participant display
                 }
                 
                 Section("Add Participant") {
